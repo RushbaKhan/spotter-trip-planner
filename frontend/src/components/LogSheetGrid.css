@@ -1,0 +1,113 @@
+.log-sheet {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.log-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.log-title {
+  font-size: 16px;
+  font-weight: 700;
+  fill: #111;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.log-subtitle {
+  font-size: 10px;
+  fill: #555;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.log-label {
+  font-size: 11px;
+  fill: #333;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.log-value {
+  font-weight: 600;
+  fill: #111;
+}
+
+.log-highlight {
+  fill: #2563eb;
+}
+
+.hour-label {
+  font-size: 9px;
+  fill: #666;
+  font-family: "IBM Plex Mono", monospace;
+}
+
+.noon-label {
+  font-size: 8px;
+  fill: #888;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.row-label {
+  font-size: 9px;
+  fill: #333;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.totals-label {
+  font-size: 10px;
+  font-weight: 600;
+  fill: #333;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.totals-value {
+  font-size: 10px;
+  fill: #333;
+  font-family: "IBM Plex Mono", monospace;
+}
+
+.section-title {
+  font-size: 10px;
+  font-weight: 600;
+  fill: #333;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.remark-text {
+  font-size: 9px;
+  fill: #333;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.remark-time {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 500;
+}
+
+.remark-loc {
+  font-weight: 600;
+}
+
+.log-footer {
+  font-size: 8px;
+  fill: #888;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+.sig-label {
+  font-size: 9px;
+  fill: #666;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+@media print {
+  .log-sheet {
+    border: none;
+    border-radius: 0;
+    page-break-inside: avoid;
+  }
+}

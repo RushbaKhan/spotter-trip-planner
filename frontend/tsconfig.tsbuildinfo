@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/autocompleteinput.tsx","./src/components/logsheetgrid.tsx","./src/components/logsheets.tsx","./src/components/tripform.tsx","./src/components/tripmap.tsx","./src/components/tripsummary.tsx"],"version":"5.9.3"}
