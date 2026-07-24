@@ -1,10 +1,9 @@
 import axios from "axios";
 import type { GeocodeResult, TripFormData, TripPlan } from "./types";
 
-const API_BASE = import.meta.env.VITE_API_BASE_URL || "";
-
+// Use same-origin /api — Vercel rewrites proxy to PythonAnywhere (no CORS issues)
 const client = axios.create({
-  baseURL: API_BASE,
+  baseURL: "",
   headers: { "Content-Type": "application/json" },
   timeout: 60000,
 });
