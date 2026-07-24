@@ -27,12 +27,19 @@ export default function App() {
       const result = await createTrip(data);
       setPlan(result);
     } catch (err: unknown) {
-      const msg =
-        err && typeof err === "object" && "response" in err
-          ? (err as { response?: { data?: { detail?: string } } }).response?.data
-              ?.detail || "Trip planning failed"
-          : "Trip planning failed";
-      setError(String(msg));
+      let msg = "Trip planning failed";
+      if (err && typeof err === "object") {
+        if ("response" in err) {
+          const resp = (err as { response?: { data?: { detail?: string }; status?: number } }).response;
+          msg = resp?.data?.detail || `Server error (${resp?.status ?? "unknown"})`;
+        } else if ("message" in err) {
+          msg = String((err as { message: string }).message);
+        }
+      }
+      if (msg === "Network Error") {
+        msg = "Cannot reach backend. Check VITE_API_BASE_URL on Vercel is set to https://rushbakhan.pythonanywhere.com";
+      }
+      setError(msg);
     } finally {
       setLoading(false);
     }
